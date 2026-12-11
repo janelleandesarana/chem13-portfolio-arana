@@ -1,0 +1,16 @@
+AI DISCLOSURE
+Course: CHEM 13 — Organic Chemistry (Lecture)
+Activity: Asynchronous Activity No. 4 — Build It, Read It (2k Full Factorial Analysis)
+Student: Janelle A. Araña 
+Year/Block: 2A
+
+- Tool: 
+1. DOE Workbench (Version 1.1) [Offline HTML application]
+  Citation: Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML application]. Course software for CHEM 13 Organic Chemistry (Lecture), Bicol University.
+- How Used: Built all four 2k factorial designs (random seed 1), entered response data in standard order (including the Case 2 correction and Case 4 natural log transformation), inspected effects/ANOVA/diagnostics/model graphs, exported 300 dpi PNG figures and PDF reports, and saved .doe.json project files.
+
+2. Gemini (AI assistant)
+- How Used: Used strictly as an allowed learning and drafting aid—to clarify statistical and chemical concepts (such as Lenth's ME/SME, curvature, Box-Cox transformations, Arrhenius activation energy, and SN1 kinetics), check arithmetic/scaffolding, and organize/refine wording and layout structure for the case sheets and repository files. All final model choices, data checks, and conclusions were verified and written in my own words.
+
+ACCOUNTABILITY STATEMENT
+I take full responsibility for the accuracy of every number, plot, model selection, chemical explanation, and file included in this submission, in accordance with the CHEM 13 syllabus and DOE Workbench Terms of Use.
